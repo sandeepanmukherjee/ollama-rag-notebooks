@@ -1,0 +1,7 @@
+chroma_db/
+sample_rag_paper.pdf
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
